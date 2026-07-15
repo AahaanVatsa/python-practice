@@ -6,6 +6,8 @@ A collection of my Python programs while learning programming, problem solving, 
 
 This repository contains my Python practice code, from basic concepts to larger projects. It is used to track my progress, improve my programming skills, and explore different areas of Python.
 
+## Folder Structure
+
 ```text
 python-practice/
 │
@@ -46,3 +48,13 @@ Run a Python file using:
 ```bash
 python3 filename.py
 ```
+
+or:
+
+```bash
+python filename.py
+```
+
+## Progress
+
+This repository will continue to grow as I learn more Python concepts, explore new libraries, and create new projects.
