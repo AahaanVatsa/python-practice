@@ -12,10 +12,10 @@ This repository contains my Python practice code, from basic concepts to larger 
 python-practice/
 │
 ├── basics/              # Fundamental Python concepts
-├── turtle/              # Turtle graphics projects and drawings
-├── games/               # Small games and interactive programs
 ├── file-handling/       # Reading from and writing to files
+├── games/               # Small games and interactive programs
 ├── projects/            # Python projects
+├── turtle/              # Turtle graphics projects and drawings
 └── README.md
 ```
 
