@@ -1,0 +1,6 @@
+file = open('URFILEPATH', 'w')
+file.write("This is John.")
+file = open('URFILEPATH', 'r')
+content = file.read()
+print(content)
+file.close()
