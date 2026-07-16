@@ -15,7 +15,7 @@ python-practice/
 ├── turtle/              # Turtle graphics projects and drawings
 ├── games/               # Small games and interactive programs
 ├── file-handling/       # Reading from and writing to files
-├── random-projects/     # Miscellaneous Python projects
+├── projects/            # Python projects
 └── README.md
 ```
 
