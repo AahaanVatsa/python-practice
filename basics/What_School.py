@@ -1,7 +1,7 @@
 age= int(input("Enter your age please."))
 match(age):
     case (0):
-        print("Go back to your mom!")
+        print("...")
     case (1 | 2 | 3):
         print("You are in preschool.")
     case (4 | 5):
