@@ -1,4 +1,4 @@
-#Defining game function so it can be used later on
+# Define game function
 def number_Guessing():
     import random 
     number= random.randint(1,100)
@@ -8,7 +8,7 @@ def number_Guessing():
         print('No problem. See you next time!')
         exit()
     if ready.upper()== 'YES':
-        #Infinite loop so it runs until guess is correct
+        # Infinite loop until correct guess
         while True:
             guess= int(input('Enter your guess please(1-100).')) 
             if guess == number:
@@ -24,6 +24,6 @@ def number_Guessing():
                 print('Too Low! Try Again.')
                 attempts= attempts + 1
                 continue
-#Used this if statement so code does not run without being called after being imported in another file.
+# Run code
 if __name__=="__main__":
     number_Guessing()
