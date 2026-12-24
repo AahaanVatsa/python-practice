@@ -6,6 +6,7 @@ def quiz_Game():
     score = 0
     print('Welcome to the Quiz Game!')
     print('Answer the following questions:')
+    
    # Traverse through dictionary items
     for question, correct_Answer in questions.items():
         answer = input(question + ' ').strip()
@@ -14,6 +15,7 @@ def quiz_Game():
         else:
             print('Incorrect! The correct answer is'+ ' '+str(correct_Answer)+'.')
     print('Your final score is ' + str(score) + ' out of '+ str(len(questions)))
-# Run code
+    
+# Allow code to run
 if __name__=="__main__":
     quiz_Game()
