@@ -1,4 +1,3 @@
-#!/usr/bin/python3
 password= None
 while password != 'myPassword1234':
 	password=input('Enter your password.')
