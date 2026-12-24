@@ -22,6 +22,7 @@ def game_World():
     # Invalid Number
     else:
         print('Invalid Number. Please enter 1 or 2.')
+        
 # Run code
 if __name__=="__main__":
     game_World()
