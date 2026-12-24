@@ -4,6 +4,7 @@ def number_Guessing():
     number= random.randint(1,100)
     attempts= 0
     ready= input('Are you ready to play? (Yes or No?)')
+    
     if ready.upper()== 'NO':
         print('No problem. See you next time!')
         exit()
@@ -24,6 +25,7 @@ def number_Guessing():
                 print('Too Low! Try Again.')
                 attempts= attempts + 1
                 continue
-# Run code
+            
+# Allow code to run
 if __name__=="__main__":
     number_Guessing()
