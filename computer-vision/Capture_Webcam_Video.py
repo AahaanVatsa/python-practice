@@ -2,7 +2,7 @@
 import cv2 as cv
 
 # Open the default webcam
-capture = cv.VideoCapture(0)
+cap = cv.VideoCapture(0)
 
 # Infinite loop to display webcam footage
 while True:
