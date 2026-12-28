@@ -10,7 +10,7 @@ def rescaleFrame(frame, scale):
     
     return cv.resize(frame, dimensions, interpolation=cv.INTER_AREA) # Return resized dimensions
 
-# Open the default webcam
+# Open the default computer webcam
 cap = cv.VideoCapture(0)
 
 # Infinite loop to display all frames
