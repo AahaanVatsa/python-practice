@@ -1,7 +1,7 @@
 # Import OpenCV
 import cv2 as cv
 
-# Open the default webcam
+# Use default computer webcam
 cap = cv.VideoCapture(0)
 
 # Infinite loop to display webcam footage
